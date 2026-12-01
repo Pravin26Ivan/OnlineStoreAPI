@@ -1,0 +1,27 @@
+{
+	"id": "fe204ce2-d1d2-4a9b-8731-15e9251ab8af",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "https://fakestoreapi.com/",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "username",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "password",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"name": "MiniProject Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2026-11-30T15:36:36.748Z",
+	"_postman_exported_using": "Postman/12.38.6"
+}
